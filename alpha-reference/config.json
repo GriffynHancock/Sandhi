@@ -1,0 +1,9 @@
+{
+  "zodiac": "sidereal",
+  "ayanamsa": "lahiri",
+  "house_system": "whole_sign",
+  "node_type": "true",
+  "ephemeris_path": "./ephe",
+  "timezone_lib": "zoneinfo",
+  "verbosity": "debug"
+}

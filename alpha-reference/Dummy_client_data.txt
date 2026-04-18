@@ -1,0 +1,759 @@
+[
+  {
+    "name": "Sarah Mitchell",
+    "email": "sarah.mitchell@gmail.com",
+    "phone": "+61 412 345 678",
+    "category": "cold",
+    "birthDate": "1987-06-15",
+    "birthTime": "14:30",
+    "birthPlace": "Melbourne, Australia",
+    "currentLocation": "Melbourne, Australia",
+    "natalSign": "Gemini",
+    "solarSign": "Gemini",
+    "lunarSign": "Aquarius",
+    "summary": "Marketing professional exploring astrology for career guidance. Interested in understanding her Gemini Sun energy and how it relates to leadership potential. Downloaded a birth chart report but hasn't booked a session yet.",
+    "appointments": [],
+    "interactions": [
+      {
+        "type": "Email",
+        "content": "Sent introductory email about natal chart reading services",
+        "timestamp": "2025-01-15 10:00"
+      }
+    ]
+  },
+  {
+    "name": "James Chen",
+    "email": "j.chen@outlook.com",
+    "phone": "+61 423 789 456",
+    "category": "Came to Workshop",
+    "birthDate": "1992-11-22",
+    "birthTime": "08:15",
+    "birthPlace": "Sydney, Australia",
+    "currentLocation": "Sydney, Australia",
+    "natalSign": "Sagittarius",
+    "solarSign": "Sagittarius",
+    "lunarSign": "Aries",
+    "summary": "Attended the January 2025 'Astrology Basics' workshop in Sydney. Sagittarius Sun with strong interest in relationship compatibility. Works in tech and is curious about timing for career transitions.",
+    "appointments": [
+      {
+        "datetime": "2025-01-18 14:00",
+        "serviceType": "Workshop",
+        "location": "Sydney CBD",
+        "isPaid": true,
+        "notes": "Astrology Basics Workshop - January 2025"
+      }
+    ],
+    "interactions": [
+      {
+        "type": "Note",
+        "content": "Very engaged during workshop, asked insightful questions about Saturn returns",
+        "timestamp": "2025-01-18 16:30"
+      }
+    ]
+  },
+  {
+    "name": "Emma Rodriguez",
+    "email": "emma.r@protonmail.com",
+    "phone": "+61 404 567 890",
+    "category": "cold",
+    "birthDate": "1995-03-08",
+    "birthTime": "21:45",
+    "birthPlace": "Brisbane, Australia",
+    "currentLocation": "Brisbane, Australia",
+    "summary": "Pisces Sun interested in spiritual development and creative pursuits. Found Sandhi through Instagram. Currently researching whether a consultation would help with understanding recent life changes.",
+    "appointments": [],
+    "interactions": [
+      {
+        "type": "Social Media",
+        "content": "Liked multiple Instagram posts about Pisces season and Neptune transits",
+        "timestamp": "2025-02-01 19:20"
+      }
+    ]
+  },
+  {
+    "name": "Michael O'Brien",
+    "email": "mobrien@icloud.com",
+    "phone": "+61 431 234 567",
+    "category": "Workshop Leads",
+    "birthDate": "1978-09-12",
+    "birthTime": "06:00",
+    "birthPlace": "Perth, Australia",
+    "currentLocation": "Perth, Australia",
+    "summary": "Virgo Sun business owner exploring astrology for team building and timing business decisions. Attended workshop in late 2024 and expressed interest in follow-up consultation for his company.",
+    "appointments": [
+      {
+        "datetime": "2024-11-20 18:00",
+        "serviceType": "Workshop",
+        "location": "Perth CBD",
+        "isPaid": true,
+        "notes": "Business Astrology Workshop"
+      }
+    ],
+    "interactions": [
+      {
+        "type": "Email",
+        "content": "Inquired about corporate astrology sessions for team of 8",
+        "timestamp": "2024-11-25 14:00"
+      },
+      {
+        "type": "Note",
+        "content": "Potential for corporate package - follow up in Q1 2025",
+        "timestamp": "2024-11-26 09:30"
+      }
+    ]
+  },
+  {
+    "name": "Priya Sharma",
+    "email": "priya.sharma@yahoo.com",
+    "phone": "+61 456 789 012",
+    "category": "warm",
+    "birthDate": "1985-07-25",
+    "birthTime": "11:30",
+    "birthPlace": "Adelaide, Australia",
+    "currentLocation": "Melbourne, Australia",
+    "summary": "Leo Sun with Scorpio Moon, yoga instructor seeking deeper understanding of her chart. Had initial consultation in December 2024 and is considering booking a relationship reading with partner.",
+    "appointments": [
+      {
+        "datetime": "2024-12-10 15:00",
+        "serviceType": "Consultation",
+        "location": "Melbourne CBD",
+        "isPaid": true,
+        "notes": "Initial natal chart reading - focus on career and creative expression"
+      },
+      {
+        "datetime": "2025-01-28 10:00",
+        "serviceType": "Follow-up",
+        "location": "Online (Zoom)",
+        "isPaid": true,
+        "notes": "Discussion of upcoming Jupiter return and teaching opportunities"
+      }
+    ],
+    "interactions": [
+      {
+        "type": "Call",
+        "content": "Discussed interest in couples reading, sent partner's birth details",
+        "timestamp": "2025-02-03 16:45"
+      },
+      {
+        "type": "Email",
+        "content": "Sent recording of second session and transit report",
+        "timestamp": "2025-01-28 12:30"
+      },
+      {
+        "type": "Note",
+        "content": "Very receptive client, likely to book synastry reading soon",
+        "timestamp": "2025-02-03 17:00"
+      }
+    ]
+  },
+  {
+    "name": "David Thompson",
+    "email": "d.thompson@gmail.com",
+    "phone": "+61 412 987 654",
+    "category": "cold",
+    "birthDate": "1999-12-31",
+    "birthDate": "1999-12-31",
+    "birthTime": "23:55",
+    "birthPlace": "Hobart, Australia",
+    "currentLocation": "Melbourne, Australia",
+    "summary": "Capricorn Sun millennial exploring quarter-life crisis through astrology. Recently moved to Melbourne for work and downloaded birth chart but hasn't engaged further.",
+    "appointments": [],
+    "interactions": []
+  },
+  {
+    "name": "Lisa Nguyen",
+    "email": "lisa.n@hotmail.com",
+    "phone": "+61 467 123 456",
+    "category": "hot",
+    "birthDate": "1990-04-17",
+    "birthTime": "16:20",
+    "birthPlace": "Melbourne, Australia",
+    "currentLocation": "Melbourne, Australia",
+    "summary": "Aries Sun entrepreneur who has had multiple sessions focusing on business timing and personal development. Currently exploring her Saturn return and considering major business expansion.",
+    "appointments": [
+      {
+        "datetime": "2024-10-15 13:00",
+        "serviceType": "Consultation",
+        "location": "Melbourne CBD",
+        "isPaid": true,
+        "notes": "Initial reading - focus on career and entrepreneurship"
+      },
+      {
+        "datetime": "2024-12-05 14:30",
+        "serviceType": "Follow-up",
+        "location": "Online (Zoom)",
+        "isPaid": true,
+        "notes": "Business timing for product launch in Q1 2025"
+      },
+      {
+        "datetime": "2025-02-01 11:00",
+        "serviceType": "Consultation",
+        "location": "Melbourne CBD",
+        "isPaid": false,
+        "notes": "Saturn return navigation and expansion timing"
+      }
+    ],
+    "interactions": [
+      {
+        "type": "Email",
+        "content": "Requested electional astrology for business launch date",
+        "timestamp": "2024-11-20 09:15"
+      },
+      {
+        "type": "Call",
+        "content": "Discussed Saturn return concerns and scheduled third session",
+        "timestamp": "2025-01-25 15:30"
+      },
+      {
+        "type": "Note",
+        "content": "High engagement client, likely to continue regular sessions",
+        "timestamp": "2025-02-01 13:00"
+      },
+      {
+        "type": "Email",
+        "content": "Payment reminder sent for February session",
+        "timestamp": "2025-02-07 10:00"
+      }
+    ]
+  },
+  {
+    "name": "Thomas Anderson",
+    "email": "t.anderson@london.ac.uk",
+    "phone": "+44 7700 900 123",
+    "category": "cold",
+    "birthDate": "1983-02-28",
+    "birthTime": "03:15",
+    "birthPlace": "London, UK",
+    "currentLocation": "London, UK",
+    "summary": "Pisces Sun academic researching cross-cultural approaches to astrology. Found Sandhi through research and may be interested in consultation while visiting Australia.",
+    "appointments": [],
+    "interactions": [
+      {
+        "type": "Email",
+        "content": "Inquiry about availability for sessions during April Australia visit",
+        "timestamp": "2025-02-05 22:00"
+      }
+    ]
+  },
+  {
+    "name": "Olivia Park",
+    "email": "olivia.park@yahoo.com.au",
+    "phone": "+61 423 456 789",
+    "category": "Came to Workshop",
+    "birthDate": "1997-08-09",
+    "birthTime": "19:00",
+    "birthPlace": "Sydney, Australia",
+    "currentLocation": "Sydney, Australia",
+    "summary": "Leo Sun creative professional who attended recent workshop. Interested in understanding her North Node in career development. Works in fashion and wants to time major career moves.",
+    "appointments": [
+      {
+        "datetime": "2025-01-25 10:00",
+        "serviceType": "Workshop",
+        "location": "Sydney CBD",
+        "isPaid": true,
+        "notes": "Career Astrology Workshop"
+      }
+    ],
+    "interactions": [
+      {
+        "type": "Note",
+        "content": "Asked detailed questions about Nodes and vocational astrology",
+        "timestamp": "2025-01-25 12:00"
+      }
+    ]
+  },
+  {
+    "name": "Robert Williams",
+    "email": "rob.williams@bigpond.com",
+    "phone": "+61 408 765 432",
+    "category": "VIP Clients",
+    "birthDate": "1965-05-14",
+    "birthTime": "07:45",
+    "birthPlace": "Melbourne, Australia",
+    "currentLocation": "Melbourne, Australia",
+    "summary": "Taurus Sun high-net-worth individual who has been working with Sandhi for over a year. Uses astrology for investment timing and personal development. Books quarterly sessions and occasionally emergency readings.",
+    "appointments": [
+      {
+        "datetime": "2024-03-15 10:00",
+        "serviceType": "Consultation",
+        "location": "Melbourne CBD",
+        "isPaid": true,
+        "notes": "Initial comprehensive chart reading"
+      },
+      {
+        "datetime": "2024-06-20 14:00",
+        "serviceType": "Follow-up",
+        "location": "Melbourne CBD",
+        "isPaid": true,
+        "notes": "Q2 2024 transit update and investment timing"
+      },
+      {
+        "datetime": "2024-09-10 11:30",
+        "serviceType": "Consultation",
+        "location": "Online (Zoom)",
+        "isPaid": true,
+        "notes": "Q3 financial planning and eclipses"
+      },
+      {
+        "datetime": "2024-11-28 15:00",
+        "serviceType": "Follow-up",
+        "location": "Melbourne CBD",
+        "isPaid": true,
+        "notes": "Emergency session - unexpected business opportunity"
+      },
+      {
+        "datetime": "2025-01-15 10:00",
+        "serviceType": "Consultation",
+        "location": "Melbourne CBD",
+        "isPaid": true,
+        "notes": "2025 annual forecast and planning"
+      },
+      {
+        "datetime": "2025-03-10 14:00",
+        "serviceType": "Follow-up",
+        "location": "Melbourne CBD",
+        "isPaid": true,
+        "notes": "Q1 2025 review and eclipse season preparation"
+      }
+    ],
+    "interactions": [
+      {
+        "type": "Call",
+        "content": "Requested emergency session for business merger timing",
+        "timestamp": "2024-11-25 16:00"
+      },
+      {
+        "type": "Email",
+        "content": "Sent detailed 2025 annual forecast document",
+        "timestamp": "2025-01-16 09:00"
+      },
+      {
+        "type": "Note",
+        "content": "VIP client - priority scheduling, quarterly retainer arrangement",
+        "timestamp": "2024-03-15 12:00"
+      },
+      {
+        "type": "Call",
+        "content": "Scheduled Q1 session, discussed upcoming Mars retrograde",
+        "timestamp": "2025-02-28 11:00"
+      },
+      {
+        "type": "Email",
+        "content": "Referral: sent colleague's details for potential consultation",
+        "timestamp": "2024-12-10 14:30"
+      }
+    ]
+  },
+  {
+    "name": "Sophie Bennett",
+    "email": "sophie.b@gmail.com",
+    "phone": "+61 434 567 891",
+    "category": "Workshop Leads",
+    "birthDate": "1988-10-03",
+    "birthTime": "12:00",
+    "birthPlace": "Brisbane, Australia",
+    "currentLocation": "Brisbane, Australia",
+    "summary": "Libra Sun seeking balance in relationships and career. Attended relationship astrology workshop and is considering couples reading with fiancé. Wedding planning in progress.",
+    "appointments": [
+      {
+        "datetime": "2024-12-08 13:00",
+        "serviceType": "Workshop",
+        "location": "Brisbane CBD",
+        "isPaid": true,
+        "notes": "Relationship Astrology Workshop"
+      }
+    ],
+    "interactions": [
+      {
+        "type": "Email",
+        "content": "Requested information about synastry and composite chart readings",
+        "timestamp": "2024-12-15 16:00"
+      },
+      {
+        "type": "Note",
+        "content": "Planning wedding for late 2025, potential for electional astrology",
+        "timestamp": "2024-12-15 17:00"
+      }
+    ]
+  },
+  {
+    "name": "Marcus Johnson",
+    "email": "marcus.j@nyc.com",
+    "phone": "+1 212 555 0198",
+    "category": "Local",
+    "birthDate": "1972-01-20",
+    "birthTime": "14:50",
+    "birthPlace": "New York, USA",
+    "currentLocation": "New York, USA",
+    "summary": "Aquarius Sun artist exploring evolutionary astrology. Found Sandhi through online community and books remote sessions. Interested in past life connections and karmic patterns.",
+    "appointments": [
+      {
+        "datetime": "2025-01-20 22:00",
+        "serviceType": "Consultation",
+        "location": "Online (Zoom)",
+        "isPaid": true,
+        "notes": "Evolutionary astrology reading - focus on South Node patterns"
+      }
+    ],
+    "interactions": [
+      {
+        "type": "Email",
+        "content": "Inquiry about evolutionary astrology approach and availability",
+        "timestamp": "2025-01-10 03:00"
+      },
+      {
+        "type": "Call",
+        "content": "Pre-session discussion about birth time rectification needs",
+        "timestamp": "2025-01-18 23:00"
+      }
+    ]
+  },
+  {
+    "name": "Rachel Kim",
+    "email": "rachel.kim@outlook.com",
+    "phone": "+61 445 678 901",
+    "category": "Repeat Customers",
+    "birthDate": "1993-09-27",
+    "birthTime": "05:30",
+    "birthPlace": "Seoul, South Korea",
+    "currentLocation": "Melbourne, Australia",
+    "summary": "Libra Sun expatriate who has become a regular client. Books sessions every 2-3 months to navigate career in new country and maintain connection to spiritual practice. Values ongoing astrological guidance.",
+    "appointments": [
+      {
+        "datetime": "2024-07-12 16:00",
+        "serviceType": "Consultation",
+        "location": "Melbourne CBD",
+        "isPaid": true,
+        "notes": "Initial reading after relocation to Australia"
+      },
+      {
+        "datetime": "2024-09-20 15:30",
+        "serviceType": "Follow-up",
+        "location": "Online (Zoom)",
+        "isPaid": true,
+        "notes": "Career transition guidance and cultural adjustment"
+      },
+      {
+        "datetime": "2024-11-15 14:00",
+        "serviceType": "Consultation",
+        "location": "Melbourne CBD",
+        "isPaid": true,
+        "notes": "Eclipse season navigation and relationship questions"
+      },
+      {
+        "datetime": "2025-01-22 16:00",
+        "serviceType": "Follow-up",
+        "location": "Online (Zoom)",
+        "isPaid": true,
+        "notes": "New year planning and Venus retrograde preparation"
+      },
+      {
+        "datetime": "2025-02-28 15:00",
+        "serviceType": "Consultation",
+        "location": "Melbourne CBD",
+        "isPaid": false,
+        "notes": "Career opportunity analysis - pending decision"
+      }
+    ],
+    "interactions": [
+      {
+        "type": "Email",
+        "content": "Requested session recording from November consultation",
+        "timestamp": "2024-11-16 10:00"
+      },
+      {
+        "type": "Call",
+        "content": "Scheduled upcoming session, discussed Venus retrograde concerns",
+        "timestamp": "2025-02-20 17:00"
+      },
+      {
+        "type": "Note",
+        "content": "Loyal client with consistent booking pattern, appreciates detailed transit reports",
+        "timestamp": "2025-01-22 17:30"
+      },
+      {
+        "type": "Email",
+        "content": "Payment reminder for February session",
+        "timestamp": "2025-02-08 11:00"
+      }
+    ]
+  },
+  {
+    "name": "Nathan Fraser",
+    "email": "nate.fraser@icloud.com",
+    "phone": "+61 456 234 567",
+    "category": "cold",
+    "birthDate": "2001-05-05",
+    "birthTime": "22:10",
+    "birthPlace": "Perth, Australia",
+    "currentLocation": "Perth, Australia",
+    "summary": "Taurus Sun Gen Z interested in astrology through TikTok. Downloaded free birth chart but hasn't engaged with paid services. Curious about career direction after university.",
+    "appointments": [],
+    "interactions": []
+  },
+  {
+    "name": "Isabella Martinez",
+    "email": "bella.martinez@gmail.com",
+    "phone": "+61 478 901 234",
+    "category": "warm",
+    "birthDate": "1980-11-08",
+    "birthTime": "18:45",
+    "birthPlace": "Adelaide, Australia",
+    "currentLocation": "Adelaide, Australia",
+    "summary": "Scorpio Sun therapist integrating astrology into her practice. Had initial consultation in January and is considering advanced training or regular supervision sessions.",
+    "appointments": [
+      {
+        "datetime": "2025-01-12 11:00",
+        "serviceType": "Consultation",
+        "location": "Online (Zoom)",
+        "isPaid": true,
+        "notes": "Chart reading with focus on vocational indicators and Chiron placement"
+      },
+      {
+        "datetime": "2025-02-06 10:30",
+        "serviceType": "Follow-up",
+        "location": "Online (Zoom)",
+        "isPaid": true,
+        "notes": "Discussion of using astrology in therapeutic practice"
+      }
+    ],
+    "interactions": [
+      {
+        "type": "Email",
+        "content": "Inquiry about professional development courses in astrology",
+        "timestamp": "2025-02-07 14:00"
+      },
+      {
+        "type": "Call",
+        "content": "Discussed potential monthly supervision sessions starting March",
+        "timestamp": "2025-02-06 11:45"
+      },
+      {
+        "type": "Note",
+        "content": "Professional client, potential for ongoing mentorship arrangement",
+        "timestamp": "2025-02-06 12:00"
+      }
+    ]
+  },
+  {
+    "name": "Chris Patel",
+    "email": "c.patel@yahoo.com.au",
+    "phone": "+61 412 345 987",
+    "category": "Pending Follow-up",
+    "birthDate": "1975-07-19",
+    "birthTime": "09:20",
+    "birthPlace": "Mumbai, India",
+    "currentLocation": "Sydney, Australia",
+    "summary": "Cancer Sun engineer who had consultation in late 2024 but hasn't booked follow-up despite initial interest. Expressed concerns about upcoming Pluto transit to natal Sun.",
+    "appointments": [
+      {
+        "datetime": "2024-12-18 13:30",
+        "serviceType": "Consultation",
+        "location": "Online (Zoom)",
+        "isPaid": true,
+        "notes": "Natal chart reading focusing on career and Pluto transit"
+      }
+    ],
+    "interactions": [
+      {
+        "type": "Email",
+        "content": "Sent follow-up email with Pluto transit timeline",
+        "timestamp": "2024-12-19 10:00"
+      },
+      {
+        "type": "Note",
+        "content": "Client seemed interested in ongoing support but hasn't responded to follow-ups",
+        "timestamp": "2025-01-15 09:00"
+      },
+      {
+        "type": "Email",
+        "content": "Gentle check-in about scheduling follow-up for Pluto transit preparation",
+        "timestamp": "2025-02-01 11:00"
+      }
+    ]
+  },
+  {
+    "name": "Amanda Kowalski",
+    "email": "a.kowalski@hotmail.com",
+    "phone": "+61 489 012 345",
+    "category": "High Profile",
+    "birthDate": "1968-12-12",
+    "birthTime": "13:00",
+    "birthPlace": "Melbourne, Australia",
+    "currentLocation": "Melbourne, Australia",
+    "summary": "Sagittarius Sun media personality who books confidential sessions. Requires discretion and flexible scheduling. Uses astrology for timing public announcements and navigating career decisions.",
+    "appointments": [
+      {
+        "datetime": "2024-08-22 19:00",
+        "serviceType": "Consultation",
+        "location": "Online (Zoom)",
+        "isPaid": true,
+        "notes": "Confidential - career timing and public image consultation"
+      },
+      {
+        "datetime": "2024-10-30 20:00",
+        "serviceType": "Follow-up",
+        "location": "Online (Zoom)",
+        "isPaid": true,
+        "notes": "Election astrology for contract negotiations"
+      },
+      {
+        "datetime": "2025-01-08 19:30",
+        "serviceType": "Consultation",
+        "location": "Online (Zoom)",
+        "isPaid": true,
+        "notes": "2025 annual forecast - confidential career planning"
+      }
+    ],
+    "interactions": [
+      {
+        "type": "Note",
+        "content": "High-profile client - maintain strict confidentiality, evening sessions only",
+        "timestamp": "2024-08-22 20:30"
+      },
+      {
+        "type": "Email",
+        "content": "Secure document transfer for annual forecast",
+        "timestamp": "2025-01-09 09:00"
+      },
+      {
+        "type": "Call",
+        "content": "Emergency consultation request for urgent timing question - scheduled",
+        "timestamp": "2024-11-15 18:00"
+      }
+    ]
+  },
+  {
+    "name": "Daniel Cooper",
+    "email": "dan.cooper@gmail.com",
+    "phone": "+61 423 789 123",
+    "category": "cold",
+    "birthDate": "1996-02-14",
+    "birthTime": "04:00",
+    "birthPlace": "Canberra, Australia",
+    "currentLocation": "Melbourne, Australia",
+    "summary": "Aquarius Sun software developer curious about astrology after friend's recommendation. Has downloaded materials but hasn't committed to a session yet. Interested in compatibility with current partner.",
+    "appointments": [],
+    "interactions": [
+      {
+        "type": "Social Media",
+        "content": "Followed on Instagram, engaged with several posts about Aquarius traits",
+        "timestamp": "2025-02-04 20:00"
+      }
+    ]
+  },
+  {
+    "name": "Victoria Chang",
+    "email": "v.chang@outlook.com.au",
+    "phone": "+61 467 890 123",
+    "category": "VIP Clients",
+    "birthDate": "1958-03-30",
+    "birthTime": "10:15",
+    "birthPlace": "Hong Kong",
+    "currentLocation": "Sydney, Australia",
+    "summary": "Aries Sun business executive with longstanding interest in astrology. Books quarterly sessions for over two years. Uses astrological timing for major business and personal decisions. Generous referral source.",
+    "appointments": [
+      {
+        "datetime": "2024-04-10 14:00",
+        "serviceType": "Consultation",
+        "location": "Sydney CBD",
+        "isPaid": true,
+        "notes": "Q2 2024 forecast and business expansion timing"
+      },
+      {
+        "datetime": "2024-07-15 15:00",
+        "serviceType": "Follow-up",
+        "location": "Online (Zoom)",
+        "isPaid": true,
+        "notes": "Mid-year review and family matters consultation"
+      },
+      {
+        "datetime": "2024-10-08 14:30",
+        "serviceType": "Consultation",
+        "location": "Sydney CBD",
+        "isPaid": true,
+        "notes": "Q4 planning and retirement considerations"
+      },
+      {
+        "datetime": "2024-12-12 16:00",
+        "serviceType": "Follow-up",
+        "location": "Sydney CBD",
+        "isPaid": true,
+        "notes": "Emergency session - family health crisis timing"
+      },
+      {
+        "datetime": "2025-01-29 14:00",
+        "serviceType": "Consultation",
+        "location": "Sydney CBD",
+        "isPaid": true,
+        "notes": "2025 comprehensive forecast and succession planning"
+      },
+      {
+        "datetime": "2025-04-15 15:00",
+        "serviceType": "Follow-up",
+        "location": "Sydney CBD",
+        "isPaid": true,
+        "notes": "Q2 2025 planning session - upcoming eclipse impacts"
+      }
+    ],
+    "interactions": [
+      {
+        "type": "Email",
+        "content": "Referred daughter for relationship consultation",
+        "timestamp": "2024-09-20 11:00"
+      },
+      {
+        "type": "Call",
+        "content": "Urgent session request for family matter - accommodated same week",
+        "timestamp": "2024-12-09 09:00"
+      },
+      {
+        "type": "Note",
+        "content": "Long-term VIP client, priority scheduling, quarterly retainer + ad-hoc sessions",
+        "timestamp": "2024-04-10 16:00"
+      },
+      {
+        "type": "Email",
+        "content": "Sent comprehensive 2025 annual report with transit timelines",
+        "timestamp": "2025-01-30 10:00"
+      },
+      {
+        "type": "Call",
+        "content": "Confirmed Q2 appointment, discussed upcoming Jupiter transit",
+        "timestamp": "2025-03-01 15:00"
+      }
+    ]
+  },
+  {
+    "name": "Benjamin Scott",
+    "email": "ben.scott@icloud.com",
+    "phone": "+61 434 123 456",
+    "category": "Came to Workshop",
+    "birthDate": "1989-06-28",
+    "birthTime": "17:30",
+    "birthPlace": "Melbourne, Australia",
+    "currentLocation": "Melbourne, Australia",
+    "summary": "Cancer Sun musician who attended workshop on creative cycles and astrology. Interested in understanding planetary timing for album releases and tour planning. Open to individual sessions.",
+    "appointments": [
+      {
+        "datetime": "2025-02-02 15:00",
+        "serviceType": "Workshop",
+        "location": "Melbourne CBD",
+        "isPaid": true,
+        "notes": "Creative Cycles & Astrology Workshop"
+      }
+    ],
+    "interactions": [
+      {
+        "type": "Note",
+        "content": "Very engaged, asked about electional astrology for album release",
+        "timestamp": "2025-02-02 17:00"
+      },
+      {
+        "type": "Email",
+        "content": "Sent workshop materials and information about creative consultations",
+        "timestamp": "2025-02-03 09:00"
+      }
+    ]
+  }
+]

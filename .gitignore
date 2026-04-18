@@ -1,0 +1,42 @@
+ephe/*.se1
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Sandhi UI/dist/
+Sandhi UI/build/
+.env
+*.log
+sandhi.db
+.coverage
+coverage/
+htmlcov/
+.env.save
+agent-progress/
+05-04-26last.txt
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+.worktrees/
+
+# Alpha-reference heavy artifacts (kept locally, not tracked)
+alpha-reference/app.zip
+alpha-reference/uploads/
+alpha-reference/ephe/
+alpha-reference/.playwright-mcp/
+alpha-reference/api_server*.log
+alpha-reference/api.log
+.remember/
+.playwright-mcp/
+.coverage
+.env
+.env.save
+.DS_Store

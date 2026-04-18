@@ -1,0 +1,87 @@
+
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: docker/backend/Dockerfile
+    container_name: sandhi-backend
+    environment:
+      # Application settings
+      - SANDHI_ENV=${SANDHI_ENV:-production}
+      - DB_PATH=/app/data/sandhi.db
+
+      # Email provider settings
+      - EMAIL_PROVIDER=${EMAIL_PROVIDER:-}
+      - RESEND_API_KEY=${RESEND_API_KEY:-}
+      - RESEND_FROM_EMAIL=${RESEND_FROM_EMAIL:-}
+      - RESEND_FROM_NAME=${RESEND_FROM_NAME:-}
+
+      # SMS provider settings
+      - SMS_PROVIDER=${SMS_PROVIDER:-}
+      - TWILIO_ACCOUNT_SID=${TWILIO_ACCOUNT_SID:-}
+      - TWILIO_AUTH_TOKEN=${TWILIO_AUTH_TOKEN:-}
+      - TWILIO_FROM_NUMBER=${TWILIO_FROM_NUMBER:-}
+
+      # SMS Gateway for Android™ (own-phone SMS — no fees)
+      - SMSGATE_HOST=${SMSGATE_HOST:-}
+      - SMSGATE_PORT=${SMSGATE_PORT:-8080}
+      - SMSGATE_LOGIN=${SMSGATE_LOGIN:-}
+      - SMSGATE_PASSWORD=${SMSGATE_PASSWORD:-}
+      - SMSGATE_FROM=${SMSGATE_FROM:-}
+
+      # Python settings
+      - PYTHONUNBUFFERED=1
+      - PYTHONDONTWRITEBYTECODE=1
+    volumes:
+      # Mount database file
+      - ./sandhi.db:/app/data/sandhi.db
+      # Mount ephemeris data (read-only)
+      - ./ephe:/app/ephe:ro
+      # Optional: Mount logs directory
+      - ./logs:/app/logs
+      # Uploaded client photos and chart images
+      - ./uploads:/app/uploads
+    ports:
+      - "8001:8001"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8001/api/now"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    restart: unless-stopped
+    networks:
+      - sandhi-network
+
+  frontend:
+    build:
+      context: .
+      dockerfile: docker/frontend/Dockerfile
+      args:
+        # API base URL for production
+        VITE_API_BASE: ${VITE_API_BASE:-http://localhost:8001/api}
+    container_name: sandhi-frontend
+    ports:
+      - "80:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:80"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    restart: unless-stopped
+    networks:
+      - sandhi-network
+
+networks:
+  sandhi-network:
+    driver: bridge
+
+volumes:
+  # Optional: Named volume for database backups
+  db-backups:
+    driver: local

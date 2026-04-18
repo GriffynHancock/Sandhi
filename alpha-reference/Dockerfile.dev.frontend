@@ -1,0 +1,23 @@
+# Development Dockerfile for React frontend with hot reload
+FROM node:20-alpine
+
+# Install curl for healthcheck
+RUN apk add --no-cache curl
+
+# Set working directory
+WORKDIR /app
+
+# Copy package files
+COPY ["Sandhi UI/package.json", "Sandhi UI/package-lock.json", "./"]
+
+# Install all dependencies (including dev dependencies)
+RUN npm ci --legacy-peer-deps
+
+# Copy source code (this will be overridden by volume mount in dev)
+COPY ["Sandhi UI/", "./"]
+
+# Expose Vite dev server port
+EXPOSE 3000
+
+# Start development server with hot reload
+CMD ["npm", "run", "dev", "--", "--host", "0.0.0.0"]

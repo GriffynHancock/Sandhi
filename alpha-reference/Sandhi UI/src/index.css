@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  /* VS Code Dark Mode Theme Colors */
+  --color-vscode-bg: #1e1e1e;
+  --color-vscode-sidebar: #252526;
+  --color-vscode-panel: #2d2d30;
+  --color-vscode-input: #3c3c3c;
+  --color-vscode-border: #454545;
+  --color-vscode-text: #d4d4d4;
+  --color-vscode-text-muted: #858585;
+  --color-vscode-text-disabled: #6a6a6a;
+  --color-vscode-accent: #007acc;
+  --color-vscode-accent-hover: #1a8ad4;
+  --color-vscode-selection: #264f78;
+  --color-vscode-active: #094771;
+  --color-vscode-success: #4ec9b0;
+  --color-vscode-warning: #dcdcaa;
+  --color-vscode-error: #f44747;
+  --color-vscode-link: #9cdcfe;
+  --color-vscode-string: #ce9178;
+  --color-vscode-scrollbar: #424242;
+  --color-vscode-scrollbar-hover: #4f4f4f;
+
+  /* Brand Colors (keeping for specific UI elements) */
+  --color-brand-orange: #ce9178;
+  --color-brand-blue: #007acc;
+  --color-brand-green: #4ec9b0;
+  --color-brand-purple: #a855f7;
+}
+
+@layer base {
+  * {
+    @apply border-vscode-border;
+  }
+  body {
+    @apply bg-vscode-bg text-vscode-text antialiased;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer utilities {
+  .custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-vscode-scrollbar) transparent;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-vscode-scrollbar rounded hover:bg-vscode-scrollbar-hover transition-colors;
+  }
+}
+
+@keyframes glow-green {
+  0% { box-shadow: 0 0 10px rgba(78, 201, 176, 0.1); }
+  100% { box-shadow: 0 0 30px rgba(78, 201, 176, 0.3); }
+}
+
+@keyframes glow-red {
+  0% { box-shadow: 0 0 10px rgba(244, 71, 71, 0.1); }
+  100% { box-shadow: 0 0 30px rgba(244, 71, 71, 0.3); }
+}

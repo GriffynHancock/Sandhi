@@ -1,0 +1,16 @@
+LONG TERM TO-DO
+
+In dummy data generation, it should be weighted for there being very few bookings on weekends, mostly on weekdays,
+ and 1.5 per day on average.
+Fix chart grid, it was working at some point?? 
+Fix the resize bar default position on the comms panel to start below the filter/search panel.
+Re-do the aesthetic based on one of the btop presets or something.
+make Comms page clients list the same as the Clients page clients list.
+Fix the size of the signs in the Clients page clients list
+Add the words Sun, Natal, Moon to the signs on the main clients page.
+fix the calendar to look more appealing, should have more visual queues 
+to draw the eye to making a booking to make it feel easier.
+Should give the clients a colour shown with a dot to the left of their name, 
+this colour is used on the bookings page for their bookings.
+When 'planet transiting house' is selected in comms, it just says for example 
+""x" will be sent x months before 2" where it should say "2 months" 

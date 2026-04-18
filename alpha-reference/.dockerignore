@@ -1,0 +1,121 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.venv/
+venv/
+ENV/
+env/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.eslintcache
+coverage/
+
+# Database
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Logs
+*.log
+logs/
+.logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Docker
+.dockerignore
+Dockerfile*
+docker-compose*.yml
+*.dockerfile
+
+# Documentation
+*.md
+README*
+CHANGELOG*
+LICENSE*
+docs/
+
+# Tests
+tests/
+test_*.py
+*_test.py
+*.spec.js
+*.test.js
+*.spec.ts
+*.test.ts
+
+# Build artifacts
+build/
+dist/
+*.tar.gz
+*.zip
+app.zip
+
+# Azure and deployment scripts
+*.sh
+azure_*
+
+# Environment files (should be mounted or passed as env vars)
+.env
+.env.*
+!.env.example
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Other project-specific files
+world-cities.csv
+Dummy_client_data.txt
+*.code-workspace
+agent-progress/
+Photos/
+scripts/
+debug_*.py
+demo_*.py
+cross_reference_*.py
+generate_*.py
+import_*.py
+seed_*.py
+test_*.py
+update_*.py
+verify_*.py
+*_NOTES.md
+*_DOCS.md
+*_REPORT.md
+*_SETUP.md
+*_SUMMARY.md
+CONFIRMATION.md
+DEV_NOTES.md
+FRONTEND_ASSET_LOGIC.md
+README_AZURE.md
+TECHNICAL_DOCS.md
